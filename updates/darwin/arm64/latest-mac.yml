@@ -1,12 +1,12 @@
-version: 0.2.3
+version: 0.2.4
 files:
   - url: >-
-      https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.3/Guitar-Lab-0.2.3-mac-arm64-r2.zip
+      https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.4/Guitar-Lab-0.2.4-mac-arm64.zip
     sha512: >-
-      owqN5Im4D2R7OWVKHZhwnWU+lqXZhDo/QEyXaRN42Aaft0oyLpOlS+jfhRzHYh2+qAHPTnV9t/e/ER8SVFhw6w==
-    size: 230264059
+      wPsho6jaSRVeQ79Crm9lyXbZgbFFo4L4A9QqQrkud1qWLf2H89zbVlOAsnz2io3fg+TujMUQIzEyqNT+5OLdPw==
+    size: 246453977
 path: >-
-  https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.3/Guitar-Lab-0.2.3-mac-arm64-r2.zip
+  https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.4/Guitar-Lab-0.2.4-mac-arm64.zip
 sha512: >-
-  owqN5Im4D2R7OWVKHZhwnWU+lqXZhDo/QEyXaRN42Aaft0oyLpOlS+jfhRzHYh2+qAHPTnV9t/e/ER8SVFhw6w==
-releaseDate: '2026-11-22T15:34:49.658Z'
+  wPsho6jaSRVeQ79Crm9lyXbZgbFFo4L4A9QqQrkud1qWLf2H89zbVlOAsnz2io3fg+TujMUQIzEyqNT+5OLdPw==
+releaseDate: '2026-12-03T20:16:04.279Z'
