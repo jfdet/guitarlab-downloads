@@ -1,12 +1,12 @@
-version: 0.2.5
+version: 0.2.6
 files:
   - url: >-
-      https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.5/Guitar-Lab-0.2.5-mac-arm64.zip
+      https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.6/Guitar-Lab-0.2.6-mac-arm64.zip
     sha512: >-
-      p1uFKsu9ZOzTHAT7PYlKpKaTlaUiczMAptVyqXTjKFAPfysR1FWK3UKCDuHvzR9HhYQ2CInjFUJkYTgDG/lnOg==
-    size: 247064447
+      /TaB3aob8Od/GHjiBRs7z9up0evcnvdSHijNJWZJErXS5AJoXIO5QA3G7JV+Ekab6CejiDGdqTCMy8cWURSecA==
+    size: 299395055
 path: >-
-  https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.5/Guitar-Lab-0.2.5-mac-arm64.zip
+  https://github.com/jfdet/guitarlab-downloads/releases/download/v0.2.6/Guitar-Lab-0.2.6-mac-arm64.zip
 sha512: >-
-  p1uFKsu9ZOzTHAT7PYlKpKaTlaUiczMAptVyqXTjKFAPfysR1FWK3UKCDuHvzR9HhYQ2CInjFUJkYTgDG/lnOg==
-releaseDate: '2026-12-30T16:12:48.442Z'
+  /TaB3aob8Od/GHjiBRs7z9up0evcnvdSHijNJWZJErXS5AJoXIO5QA3G7JV+Ekab6CejiDGdqTCMy8cWURSecA==
+releaseDate: '2026-12-31T15:15:09.496Z'
